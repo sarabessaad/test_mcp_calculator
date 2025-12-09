@@ -9,7 +9,7 @@
             ],
         },
         "operations":{
-            "type": "stdio",
+            "type": "http",
             "url": "https://operational-chocolate-sloth.fastmcp.app/mcp"
         }
     }
