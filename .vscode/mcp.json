@@ -1,0 +1,20 @@
+{
+    "servers": {
+        "greetings":{
+            "type": "stdio",
+            "command": "uv",
+            "args": [
+                "run",
+                "greetings.py"
+            ],
+        },
+        "operations":{
+            "type": "stdio",
+            "command": "uv",
+            "args": [
+                "run",
+                "operations.py"
+            ],
+        }
+    }
+}
